@@ -1,0 +1,17 @@
+# ROMs e partidas ficam no computador
+/ROM/
+*.bin
+*.gen
+*.smd
+*.mdx
+*.rom
+*Faery*.md
+*Fairy*.md
+*.zip
+*.7z
+*.rar
+*.sav
+*.srm
+*.state*
+__pycache__/
+*.pyc
