@@ -22,7 +22,7 @@ A distribuição inclui o patch, o editor, os textos, o código e as capturas. A
 | Tamanho | 524.288 bytes |
 | CRC32 original | 963F4969 |
 | SHA-256 original | `3041ea2a9e62ed8896f925b7d52c829ff86ac08df2f6ab78f70cfc749c34db94` |
-| SHA-256 da prévia | `d6fdf7d51369d09efdaa020b46e36e454a35d4eb3a429dd8216511fb4e2f6e10` |
+| SHA-256 da prévia | `64203982af1f7c0e06105616abdcce4bf77bbdf0e4e8929a25df7ceb3bca5e1b` |
 
 ## Editor de tradução para Windows
 
@@ -88,3 +88,9 @@ Conferir em jogo a compra com os três irmãos, os nomes e plurais de itens enco
 - Iniciativa e coordenação do projeto por [davidcarloss70-oss](https://github.com/davidcarloss70-oss).
 - Tradução, adaptação da fonte, ferramentas e testes iniciais com assistência de IA (Codex, OpenAI).
 - Os créditos originais do jogo foram preservados. Esta é uma tradução de fãs.
+
+## Crédito na abertura
+
+A versão atual do patch mostra [davidcarloss70-oss](https://github.com/davidcarloss70-oss) por cerca de dois segundos antes da abertura original. Para obter a atualização, aplique o IPS atual à ROM original limpa.
+
+![Crédito da tradução](credito.png)

@@ -139,6 +139,8 @@ def build(data,tr):
         b=MOVED.get(b,(0,b))[1]
         put(out,a,b,encode(s)+b'\0',key)
     if len(out)!=len(data): raise ValueError("Tamanho alterado")
+    import credito
+    credito.aplicar(out, 0x7f000)
     struct.pack_into('>I',out,0x7ee54,checksum_ea(out))
     struct.pack_into('>H',out,398,checksum(out))
     return bytes(out)
